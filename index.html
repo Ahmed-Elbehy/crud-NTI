@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="sweetAlert2/css/sweetalert2.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap/bootstrap.min.css">
+
+    <title>Ready file</title>
+</head>
+<body> 
+
+    <div class="ligte-mood" id="mood"> 
+        <!-- ! start toggle BTN mood-->
+        <!-- From Uiverse.io by Madflows --> 
+        <div class="toggle-switch fixed-top">
+        <label class="switch-label">
+            <input type="checkbox" class="checkbox" id="checkbox">
+            <span class="slider" id="slider"></span>
+            </label>
+        </div> 
+        <!--! end toggle BTN mood -->
+        <!-- ? start crad -->
+        <div class="container overflow-hidden pt-5">
+            
+            <div class="row justify-content-center">
+                <!-- start inputs div-->
+                <div class="inputs col-9 p-5 mb-2 ">
+                    <!-- ? start title -->
+                    <div class="title">
+                        <h1 class="text-center text-uppercase">crud system</h1>
+                    </div>
+                    <!-- ? end title -->
+                    <!--~ start inputs  -->
+                    <div class="prodact-name">
+                        <label for="name" class="form-label text-capitalize">prodact Name :</label>
+                        <input 
+                        type="text" 
+                        class="form-control"
+                        placeholder="prodact-name" 
+                        id="name">
+                        <div class="alert alert-danger mt-2 d-none" id="nameAlert">
+                            product name must start with capital letter and be between 3 to 8
+                            letters
+                        </div>            
+                    </div>
+                    <div class="prodact-price">
+                        <label for="description" class="form-label text-capitalize">product price :</label>
+                        <input type="text" class="form-control"  placeholder="prodact--price" id="price">
+                        <div class="alert alert-danger mt-2 d-none" id="priceAlert">
+                        min price is 1000 and max price is 10000
+                        </div>
+                    </div>
+
+                    <div class="prodact-type">
+                        <label for="type" class="form-label text-capitalize">product type :</label>
+                        <input type="text" class=" form-control"  placeholder="prodact-type" id="type">
+                        <div class="alert alert-danger mt-2 d-none" id="typeAlert">
+                            enter Phone|phone|screen|Screen|watch|Watch
+                        </div>
+                    </div>
+
+                    <div class="prodact-description text-capitalize">
+                        <label for="description" class="form-label">product description :</label>
+                        <input type="text" class=" form-control"  placeholder="prodact-desc" id="description">
+                        <div class="alert alert-danger mt-2 d-none" id="descriptionAlert">
+                            enter from 1 to 5000 leaters 
+                        </div>
+                    </div>
+
+                    <div class="prodact-image text-capitalize">
+                        <label for="image" class="form-label">prodact image :</label>
+                        <input type="file" class="form-control" id="image">
+                    </div>
+
+                    <div class="count text-capitalize" id="div-count">
+                        <label for="count" class="form-label">count:</label>
+                        <input type="number" class="form-control" placeholder="enter-prodacts-count" id="count">
+                        
+                    </div>
+                    <!--~ end inputs  -->
+                    <!-- ! state add button -->
+                    <div class="add text-center ">
+                        <button class="btn add-btn rounded-5 text-uppercase" id="add">add prudact</button>
+                    </div>
+                    <!-- ! end add button -->
+                    
+                    <!-- ! start search input -->
+                    <div class="d-flex justify-content-center">
+                        <!-- From Uiverse.io by OnlyCodeChannel --> 
+                        <div class="searchBox">
+                            <input class="searchInput" type="search"  placeholder="Search something" id="search">
+                            <button class="searchButton" href="#" >
+                                <svg xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 29 29" fill="none">
+                                    <g clip-path="url(#clip0_2_17)">
+                                        <g filter="url(#filter0_d_2_17)">
+                                            <path d="M23.7953 23.9182L19.0585 19.1814M19.0585 19.1814C19.8188 18.4211 20.4219 17.5185 20.8333 16.5251C21.2448 15.5318 21.4566 14.4671 21.4566 13.3919C21.4566 12.3167 21.2448 11.252 20.8333 10.2587C20.4219 9.2653 19.8188 8.36271 19.0585 7.60242C18.2982 6.84214 17.3956 6.23905 16.4022 5.82759C15.4089 5.41612 14.3442 5.20435 13.269 5.20435C12.1938 5.20435 11.1291 5.41612 10.1358 5.82759C9.1424 6.23905 8.23981 6.84214 7.47953 7.60242C5.94407 9.13789 5.08145 11.2204 5.08145 13.3919C5.08145 15.5634 5.94407 17.6459 7.47953 19.1814C9.01499 20.7168 11.0975 21.5794 13.269 21.5794C15.4405 21.5794 17.523 20.7168 19.0585 19.1814Z" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" shape-rendering="crispEdges"></path>
+                                        </g>
+                                    </g>
+                                    <defs>
+                                        <filter id="filter0_d_2_17" x="-0.418549" y="3.70435" width="29.7139" height="29.7139" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                            <feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood>
+                                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"></feColorMatrix>
+                                            <feOffset dy="4"></feOffset>
+                                            <feGaussianBlur stdDeviation="2"></feGaussianBlur>
+                                            <feComposite in2="hardAlpha" operator="out"></feComposite>
+                                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"></feColorMatrix>
+                                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2_17"></feBlend>
+                                            <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2_17" result="shape"></feBlend>
+                                        </filter>
+                                        <clipPath id="clip0_2_17">
+                                            <rect width="28.0702" height="28.0702" fill="white" transform="translate(0.403503 0.526367)"></rect>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- ! end search input -->
+                </div>
+                <!-- end inputs div-->
+
+                <!-- ^ start outPutts div -->
+                <div class="outputs bg-body d-flex justify-content-center">
+                    <table class=" table  table-striped">
+                        <thead>
+                            <tr class="row mb-3 justify-content-center">
+                                <th class="col-sm-6 col-md-1">#</th>
+                                <th class="col-sm-6 col-md-1 text-uppercase">count</th>
+                                <th class="col-sm-6 col-md-1 text-uppercase">name</th>
+                                <th class="col-sm-6 col-md-1 text-uppercase">price</th>
+                                <th class="col-sm-6 col-md-2 text-uppercase">type</th>
+                                <th class="col-sm-6 col-md-2 text-uppercase">description</th>
+                                <th class="col-sm-6 col-md-2 text-uppercase">image</th>
+                                <th class="col-sm-6 col-md-2 text-uppercase"> actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody">
+                            <!-- <tr class="row justify-content-center">
+                                <td class="col-sm-6 col-md-1">1</td>
+                                <td class="col-sm-6 col-md-2">prudact-name</td>
+                                <td class="col-sm-6 col-md-1">2000000</td>
+                                <td class="col-sm-6 col-md-2">prudact-type</td>
+                                <td class="col-sm-6 col-md-2">prudact-description</td>
+                                <td class="col-sm-6 col-md-2">prudact-image</td>
+                                <td class="col-sm-6 col-md-1">
+                                    <button type="button" class="btn delet-btn btn-danger ">
+                                        <i class="fa-solid fa-trash-can"></i>
+                                    </button>
+                                </td>
+                                <td class="col-sm-6 col-md-1">
+                                    <button type="button" class="btn update-btn btn-primary">
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+                                </td>
+                            </tr> -->
+                        </tbody>
+                    </table>
+                </div>
+                <!-- ^ end outPutts div -->
+            </div>
+        </div>
+    </div>
+        <!-- ? start crad -->       
+
+    <script src="JS/all.min.js"></script>
+    <script src="sweetAlert2/js/sweetalert2.min.js"></script>
+    
+    <script src="JS//bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>

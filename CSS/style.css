@@ -1,0 +1,228 @@
+:root{
+  /* Ligte mood */
+  --ligte-mood-bg:#0dcaf0cc;
+  --ligte-moodfont-color:#28292c;
+  /* Dark mood */
+  --dark-mood-bg: rgb(101, 120, 136);
+    --dark-moodfont-color:#ffffff;
+}
+
+
+ /* ! start ligte mood && dark mood */
+.dark-mood{
+  background-color:rgb(54, 51, 51);
+  color: white;
+}
+/* From Uiverse.io by Madflows */ 
+.toggle-switch {
+  position:relative;
+  width: 50px;
+  height: 100px;
+  --light: #d8dbe0;
+  --dark: #28292c;
+  --link: rgb(27, 129, 112);
+  --link-hover: rgb(24, 94, 82);
+  margin:10px;
+}
+
+.switch-label {
+  position: absolute;
+  width: 100%;
+  height: 60px;
+  background-color: var(--dark);
+  border-radius: 25px;
+  cursor: pointer;
+  border: 3px solid var(--dark);
+}
+
+.checkbox {
+  position: absolute;
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 25px;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.checkbox:checked ~ .slider {
+  background-color: var(--light);
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  -webkit-box-shadow: inset 12px -4px 0px 0px var(--light);
+  box-shadow: inset 12px -4px 0px 0px var(--light);
+  background-color: var(--dark);
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.checkbox:checked ~ .slider::before {
+  -webkit-transform: translatey(50px);
+  -ms-transform: translatey(50px);
+  transform: translatey(10px);
+  background-color: var(--dark);
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+/* ! end ligte mood && dark mood */
+
+/* ? start crad */
+/* * start inputs style */
+.container .row .inputs .title h1{
+  font-style: italic;
+}
+.container .row .inputs input:not(.searchInput){
+  margin: 5px auto 20px;
+}
+.container .add-btn{
+  max-width: 250px;
+  padding-inline:50px;
+  letter-spacing: 1.2px;
+  transition: 0.8s;
+  font-size: large;
+  font-weight: 600;
+}
+.container .add-btn:hover{
+  letter-spacing: 2px;
+}
+/* * start inputs style */
+
+/* & start search input style */
+/* From Uiverse.io by OnlyCodeChannel */ 
+.searchBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 400px;
+  gap: 8px;
+  background: var(--dark-moodfont-color);
+  border-radius: 50px;
+  position: relative;
+  top:15px
+}
+
+.searchButton {
+  color: white;
+  position: absolute;
+  right: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--gradient-2, linear-gradient(90deg, #2AF598 0%, #009EFD 100%));
+  border: 0;
+  display: inline-block;
+  transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+}
+/*hover effect*/
+button:hover {
+  color: #fff;
+  background-color: #1A1A1A;
+  box-shadow: rgba(0, 0, 0, 0.5) 0 10px 20px;
+  transform: translateY(-3px);
+}
+/*button pressing effect*/
+button:active {
+  box-shadow: none;
+  transform: translateY(0);
+}
+
+.searchInput {
+  border: none;
+  background: none;
+  outline: none;
+  color: var(--ligte-moodfont-color);
+  font-size: 15px;
+  padding: 15px 46px 15px 26px;
+}
+
+/* & end search input style */
+
+
+/* !start outputs style */
+.outputs table{
+  margin-block: 20px;
+  border-radius: 20px;
+  ;
+
+  
+}
+.outputs table tr{
+  padding-inline: 10px;
+  text-align: center;
+}
+
+  
+/* ! endoutputs style */
+
+
+
+
+
+
+/* ~start div inputs on ligte mood*/
+.ligte-mood  .row .inputs{
+  background-color:var(--ligte-mood-bg);
+  border-radius: 20px;
+}
+.ligte-mood .container .row .inputs .form-label{
+  color:var(--ligte-moodfont-color);
+  font-size: large;
+  font-weight: 500;
+  font-style: italic;
+}
+.ligte-mood .container .add-btn{
+  background-color: rgb(5, 149, 36) ;
+  color: var(--dark-moodfont-color);
+}
+.ligte-mood .container .add-btn:hover{
+  background-color: rgb(7, 108, 29) ;
+  color: var(--dark-moodfont-color);
+}
+/* ~ end div inputs on ligte mood*/
+
+
+/* ~ start div inputs on dark mood*/
+.dark-mood .container .row .inputs .title h1{
+  color: var(--dark-moodfont-color);
+  font-style: italic;
+}
+.dark-mood .container .row .inputs{
+  background-color:var(--dark-mood-bg) ;
+  border-radius: 20px;
+}
+.dark-mood .container .row .inputs .form-label{
+  color:var(--dark-moodfont-color);
+  font-size: large;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.dark-mood .container .add-btn{
+  background-color: var(--dark-moodfont-color) ;
+  color: var(--ligte-moodfont-color);
+}
+.dark-mood .container .add-btn:hover{
+  background-color: rgb(212, 218, 214) ;
+  color: var(--ligte-moodfont-color);
+}
+
+.dark-mood .outputs table tr td,
+.dark-mood .outputs table tr th{
+  background-color: var(--dark-mood-bg);
+  color: var(--dark-moodfont-color);
+}
+
+/* ~ end div inputs on dark mood*/
+/* ? end crad */
